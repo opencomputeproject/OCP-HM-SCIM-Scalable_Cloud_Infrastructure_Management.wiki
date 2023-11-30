@@ -1,4 +1,4 @@
-![OCP-cloud-service-model-logo](https://github.com/opencomputeproject/OCP-HM-CSM-Cloud_Service_Model/assets/111308254/253f808f-c19e-40f1-96a5-f37a5322035a)
+<img src="https://github.com/opencomputeproject/OCP-HM-CSM-Cloud_Service_Model/assets/111308254/253f808f-c19e-40f1-96a5-f37a5322035a" width="125" alt="OCP Cloud Service Model logo" />
 
 # Welcome to the OCP Cloud Service Model Workstream WIKI!
 
