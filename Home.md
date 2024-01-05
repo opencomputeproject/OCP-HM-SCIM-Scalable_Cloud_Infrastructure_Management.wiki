@@ -16,6 +16,8 @@ Existing solutions do not comprehend the end-to-end lifecycle of systems; most o
 
 Compliance and security would also restrict the level of collaboration between components and vendors/customers, if implemented outside of a well-defined standard.
 
+[DRAFT: under active discussion/consideration] OCP installations are also lacking a complete *Fleet Management product*, this group could drive the collaboration into creating some.
+
 ### Solution Requirements
 Our workstream is aiming to drive an industry-wide collaboration to address the above, in solution[s] that would be: 
  - Based on Standards 
