@@ -47,5 +47,25 @@ Our workstream is aiming to drive an industry-wide collaboration to address the 
 * 2021 Future Technologies Initiative Kickoff Webinar - [Video](https://www.youtube.com/watch?v=7YfYmUWFt_8), [Slides](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/1da1e37821a422333c9b931390bac962075d20f2.pdf)
 
 ## Recordings from Past Calls
+* [February 02, 2024](https://www.youtube.com/watch?v=nDm9YHXnJys)
+* [January 26, 2024](https://www.youtube.com/watch?v=lmQeSaHTJ5U)
+* [January 19, 2024](https://www.youtube.com/watch?v=NIRNDQaxhoE)
+* [January 12, 2024](https://www.youtube.com/watch?v=dxYm74O7pWI)
+* [January 05, 2024](https://www.youtube.com/watch?v=-hYBg1wl_7Y)
+* [December 22, 2023](https://www.youtube.com/watch?v=B8bb0iPyLWo)
+* [December 15, 2023](https://www.youtube.com/watch?v=FK5q9OICHO0)
+* [December 8, 2023](https://www.youtube.com/watch?v=Boq1ooGut6Y)
+* [December 01, 2023](https://www.youtube.com/watch?v=2jGs0qXn_ks)
+* [November 17, 2023](https://www.youtube.com/watch?v=4QCSXWtXqEs)
+* [November 3, 2023](https://www.youtube.com/watch?v=BgZpKmhUaWA)
+* [October 27, 2023](https://www.youtube.com/watch?v=wE_kjhc8vIE)
+* [October 13, 2023](https://www.youtube.com/watch?v=5XrYbyx7xeg)
+* [October 6, 2023](https://www.youtube.com/watch?v=CkCXZlX2R0E)
+* [September 29, 2023](https://www.youtube.com/watch?v=f39lPXNXRNk)
+* [September 26, 2023](https://www.youtube.com/watch?v=WbZXtAD-Bqc)
+* [September 22, 2023](https://www.youtube.com/watch?v=jANZI1E4gBE)
+* [September 15, 2023](https://www.youtube.com/watch?v=NM4_-Vlnm98)
+* [September 08, 2023 @ 9:15AM](https://www.youtube.com/watch?v=G3aPk6A3HJg)
+* [September 08, 2023 @ 9AM](https://www.youtube.com/watch?v=b3EgxzJ6iF8)
+* [September 01, 2023](https://www.youtube.com/watch?v=yJppToLgQL0)
 
-* Coming Soon
