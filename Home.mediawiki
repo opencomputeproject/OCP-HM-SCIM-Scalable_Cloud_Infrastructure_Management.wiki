@@ -1,0 +1,60 @@
+<img src="https://github.com/opencomputeproject/OCP-HM-CSM-Cloud_Service_Model/assets/111308254/253f808f-c19e-40f1-96a5-f37a5322035a" width="125" alt="OCP Cloud Service Model logo" />
+
+This workstream was originally formed under the **Future Technologies Initiative** in 2019.  In 2023, the workstream became a workstream within the Hardware Management Project
+
+===Leadership===
+
+* Workstream Lead
+:- [mailto:sammy.nachimuthu@ocproject.net Murugasamy (Sammy) Nachimuthu] (Intel) and [mailto:panos.christeas@ocproject.net Panos Christeas] (Meta)
+
+===Get Involved by===
+
+* Joining the mailing list - [https://ocp-all.groups.io/g/Cloud-Service-Model CSM Mailing list]
+* Attending the meetings - [https://www.opencompute.org/projects/cloud-service-model-workstream CSM Meeting calendar]
+
+===Documents===
+* Meeting Minutes - Coming Soon
+
+===Past FTI Events===
+* 2021 Future Technologies Initiative Kickoff Webinar - [https://www.youtube.com/watch?v=7YfYmUWFt_8 Video], [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/1da1e37821a422333c9b931390bac962075d20f2.pdf Slides]
+
+===Recordings from Past Calls===
+* [https://www.youtube.com/watch?v=bE-T07XHEck Jul 12, 2024]
+* [https://www.youtube.com/watch?v=4KoCcp_KsXw Jun 28, 2024]
+* [https://www.youtube.com/watch?v=l-UE3kcPTaU Jun 21, 2024]
+* [https://www.youtube.com/watch?v=DfRxnIa42FQ Jun 14, 2024]
+* [https://www.youtube.com/watch?v=cLauJfNJCa4 Jun 07, 2024]
+* [https://www.youtube.com/watch?v=Y_TRW5Dhhys May 31, 2024]
+* [https://www.youtube.com/watch?v=IGbFCtyGkdA May 24, 2024]
+* [https://www.youtube.com/watch?v=6gwZ84HLa58 May 17, 2024]
+* [https://www.youtube.com/watch?v=jWbnwgbcmxw May 10, 2024]
+* [https://www.youtube.com/watch?v=OooZpVck-uA Apr 19, 2024]
+* [https://www.youtube.com/watch?v=VLycjZJ7ncw Apr 12, 2024]
+* [https://www.youtube.com/watch?v=575kZ9psKlE Apr 05, 2024]
+* [https://www.youtube.com/watch?v=3UQlOBOz-W4 Mar 15, 2024]
+* [https://www.youtube.com/watch?v=VIoBnpuBR1A Mar 08, 2024]
+* [https://www.youtube.com/watch?v=1JjobX_fXe8 Mar 01, 2024]
+* [https://www.youtube.com/watch?v=_ddEPIqZF-c Feb 23, 2024]
+* [https://www.youtube.com/watch?v=HouKXHQI_nQ Feb 16, 2024]
+* [https://www.youtube.com/watch?v=kKbF7-I0Zeg Feb 09, 2024]
+* [https://www.youtube.com/watch?v=nDm9YHXnJys February 02, 2024]
+* [https://www.youtube.com/watch?v=lmQeSaHTJ5U January 26, 2024]
+* [https://www.youtube.com/watch?v=NIRNDQaxhoE January 19, 2024]
+* [https://www.youtube.com/watch?v=dxYm74O7pWI January 12, 2024]
+* [https://www.youtube.com/watch?v=-hYBg1wl_7Y January 05, 2024]
+* [https://www.youtube.com/watch?v=B8bb0iPyLWo December 22, 2023]
+* [https://www.youtube.com/watch?v=FK5q9OICHO0 December 15, 2023]
+* [https://www.youtube.com/watch?v=Boq1ooGut6Y December 8, 2023]
+* [https://www.youtube.com/watch?v=2jGs0qXn_ks December 01, 2023]
+* [https://www.youtube.com/watch?v=4QCSXWtXqEs November 17, 2023]
+* [https://www.youtube.com/watch?v=BgZpKmhUaWA November 3, 2023]
+* [https://www.youtube.com/watch?v=wE_kjhc8vIE October 27, 2023]
+* [https://www.youtube.com/watch?v=5XrYbyx7xeg October 13, 2023]
+* [https://www.youtube.com/watch?v=CkCXZlX2R0E October 6, 2023]
+* [https://www.youtube.com/watch?v=f39lPXNXRNk September 29, 2023]
+* [https://www.youtube.com/watch?v=WbZXtAD-Bqc September 26, 2023]
+* [https://www.youtube.com/watch?v=jANZI1E4gBE September 22, 2023]
+* [https://www.youtube.com/watch?v=NM4_-Vlnm98 September 15, 2023]
+* [https://www.youtube.com/watch?v=G3aPk6A3HJg September 08, 2023 @ 9:15AM]
+* [https://www.youtube.com/watch?v=b3EgxzJ6iF8 September 08, 2023 @ 9AM]
+* [https://www.youtube.com/watch?v=yJppToLgQL0 September 01, 2023]
