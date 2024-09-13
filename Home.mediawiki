@@ -4,7 +4,7 @@ This workstream's purpose is to drive an industry-wide effort to address ''scali
 
 [[Workstream-Scope|Full Scope statement]]
 
-This workstream was originally formed under the **Future Technologies Initiative** in 2019.  In 2023, the workstream became a workstream within the Hardware Management Project
+This workstream was originally formed under the '''Future Technologies Initiative''' in 2019.  In 2023, the workstream became a workstream within the Hardware Management Project
 
 ===Workstream Co-Leads===
 
