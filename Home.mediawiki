@@ -1,19 +1,35 @@
 <img src="https://github.com/opencomputeproject/OCP-HM-CSM-Cloud_Service_Model/assets/111308254/253f808f-c19e-40f1-96a5-f37a5322035a" width="125" alt="OCP Cloud Service Model logo" />
 
+This workstream's purpose is to drive an industry-wide effort to address ''scaling'' of hardware management systems to the size of Cloud Service Providers, across the lifecycle of assets and vendor-customer boundaries.
+
+[[Workstream-Scope|Full Scope statement]]
+
 This workstream was originally formed under the **Future Technologies Initiative** in 2019.  In 2023, the workstream became a workstream within the Hardware Management Project
 
 ===Leadership===
 
-* Workstream Lead
-:- [mailto:sammy.nachimuthu@ocproject.net Murugasamy (Sammy) Nachimuthu] (Intel) and [mailto:panos.christeas@ocproject.net Panos Christeas] (Meta)
+* Workstream Leads
+:- [mailto:sammy.nachimuthu@ocproject.net Murugasamy (Sammy) Nachimuthu] (Intel) 
+:- and [mailto:panos.christeas@ocproject.net Panos Christeas] (Meta)
 
 ===Get Involved by===
 
 * Joining the mailing list - [https://ocp-all.groups.io/g/Cloud-Service-Model CSM Mailing list]
 * Attending the meetings - [https://www.opencompute.org/projects/cloud-service-model-workstream CSM Meeting calendar]
 
-===Documents===
+===Documents, Presentations===
+
+====Meeting minutes and agenda====
+* [https://docs.google.com/document/d/1vPJdjn7EMsydoxQxTW1xE7wXLqmvODrzmVlVOvhPC48 Running Agenda]
 * Meeting Minutes - Coming Soon
+
+====Published presentations====
+* Coming soon
+
+====Work In Progress (unpublished)====
+* [https://docs.google.com/document/d/1S2YijtKhV9FdHZiBLcyZGsun7N6yTGymaPzw0XJaObw Telemetry Data sharing white paper]
+* [https://docs.google.com/document/d/1eXivH4qBLYZZ3qdp-k-8z3ONj1T0-_HLFpjTa97tnVQ In-band Management Agent]
+* 
 
 ===Past FTI Events===
 * 2021 Future Technologies Initiative Kickoff Webinar - [https://www.youtube.com/watch?v=7YfYmUWFt_8 Video], [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/1da1e37821a422333c9b931390bac962075d20f2.pdf Slides]
