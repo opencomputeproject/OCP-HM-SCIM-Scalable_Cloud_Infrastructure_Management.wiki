@@ -8,20 +8,20 @@ This workstream was originally formed under the **Future Technologies Initiative
 
 ===Leadership===
 
-* Workstream Leads
+* Workstream Co-Leads
 :- [mailto:sammy.nachimuthu@ocproject.net Murugasamy (Sammy) Nachimuthu] (Intel) 
-:- and [mailto:panos.christeas@ocproject.net Panos Christeas] (Meta)
+:- [mailto:panos.christeas@ocproject.net Panos Christeas] (Meta)
 
 ===Get Involved by===
 
 * Joining the mailing list - [https://ocp-all.groups.io/g/Cloud-Service-Model CSM Mailing list]
-* Attending the meetings - [https://www.opencompute.org/projects/cloud-service-model-workstream CSM Meeting calendar]
+* Attending the meetings
 
 ===Documents, Presentations===
 
 ====Meeting minutes and agenda====
 * [https://docs.google.com/document/d/1vPJdjn7EMsydoxQxTW1xE7wXLqmvODrzmVlVOvhPC48 Running Agenda]
-* Meeting Minutes - Coming Soon
+* Meeting Minutes - Coming Soon [https://www.opencompute.org/projects/cloud-service-model-workstream CSM Meeting calendar]
 
 ====Published presentations====
 * Coming soon
@@ -31,8 +31,12 @@ This workstream was originally formed under the **Future Technologies Initiative
 * [https://docs.google.com/document/d/1eXivH4qBLYZZ3qdp-k-8z3ONj1T0-_HLFpjTa97tnVQ In-band Management Agent]
 * 
 
-===Past FTI Events===
+===Past Events===
+==== FTI ====
 * 2021 Future Technologies Initiative Kickoff Webinar - [https://www.youtube.com/watch?v=7YfYmUWFt_8 Video], [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/1da1e37821a422333c9b931390bac962075d20f2.pdf Slides]
+
+====Workstream===
+* Coming
 
 ===Recordings from Past Calls===
 * [https://www.youtube.com/watch?v=WDImzVXL7lM Aug 09, 2024]
