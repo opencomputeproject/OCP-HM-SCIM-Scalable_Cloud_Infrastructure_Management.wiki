@@ -1,0 +1,16 @@
+== Problem Statement ==
+Large scale deployments require the ability to deploy and manage systems of more than a moderate (order of 10k+) population. Currently available manageability solutions do not comprehend large scale deployment models. Scaling is defined as the ability to combine/aggregate/correlate control data across layers from multiple systems (including in-band and out-of-band, or composite management systems. 
+
+Rigid manageability solutions that only apply to a narrow set of models and would not extend/apply to different systems are also a barrier to scalability. Large datacenters are designed around an ecosystem of both open and proprietary components; a fragmented manageability is inefficient and incomplete. 
+
+Existing solutions do not comprehend the end-to-end lifecycle of systems; most only cover the production phase. Life-cycle of systems (of a datacenter) is not well defined, either.
+
+Compliance and security would also restrict the level of collaboration between components and vendors/customers, if implemented outside of a well-defined standard.
+
+== Solution Requirements ==
+Our workstream is aiming to drive an industry-wide collaboration to address the above, in solution[s] that would be: 
+* Based on Standards 
+* Combine in-band and out-of-band
+* Handle large sizes (order of millions) of systems and their continuous [telemetry/control] data streams
+* Life cycle should cover planning to decommission of systems (assets) and all stages in between
+* Security applied across the solution (data sharing, confidentiality, customer/infrastructure segmentation)
