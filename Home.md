@@ -1,0 +1,122 @@
+## Cloud Service Model workstream
+
+<img src="https://github.com/opencomputeproject/OCP-HM-CSM-Cloud_Service_Model/assets/111308254/253f808f-c19e-40f1-96a5-f37a5322035a" width="125" alt="OCP Cloud Service Model logo" />
+
+This workstream's purpose is to drive an industry-wide effort to address
+*scaling* of hardware management systems to the size of Cloud Service
+Providers, across the lifecycle of assets and vendor-customer
+boundaries.
+
+[Full Scope statement](Workstream-Scope "wikilink")
+
+This workstream was originally formed under the **Future Technologies
+Initiative** in 2019. In 2023, the workstream became a workstream within
+the Hardware Management Project
+
+### Workstream Co-Leads
+
+  
+\- [Murugasamy (Sammy)
+Nachimuthu](mailto:sammy.nachimuthu@ocproject.net) (Intel)
+
+\- [Panos Christeas](mailto:panos.christeas@ocproject.net) (Meta)
+
+### Get Involved by
+
+- Joining the mailing list - [CSM Mailing list](https://ocp-all.groups.io/g/Cloud-Service-Model)
+- Attending the meetings 
+
+### Documents, Presentations
+
+#### Meeting minutes and agenda
+
+-   [Running
+    Agenda](https://docs.google.com/document/d/1zpPrzQoyWA5AkrpGKUQpyQKYmi3oNZeu)
+-   Meeting Minutes - Coming Soon
+    \[<https://www.opencompute.org/projects/cloud-service-model-workstream> CSM
+    Meeting calendar\]
+
+#### Published presentations
+
+| Year | Venue | Title           |     |
+|------|-------|-----------------|-----|
+| 2024 |Regional Summit Lisbon | Lifecycle Management | [slides](https://docs.google.com/presentation/d/1j022Pm1XgZWr-VmkLtRCstCH5FWSjw5g) |
+| 2023 |OCP Global Summit| De-mystifying In-Band/Out-of-Band methods | [slides](https://docs.google.com/presentation/d/1YlOJyE2U5odVFEE2YtpkSAm7JqCBa-QK/) |
+| 2023 |OCP Global Summit | Panel: OCP framework for utilizing ML/AI for at scale fleet management | [slides](https://docs.google.com/presentation/d/1OW_d0Kn826T_HMGUViy8CBUKyI5X66_q/) |
+| 2023 |OCP Global Summit | Lifecycle at scale | [slides](https://docs.google.com/presentation/d/1mHD82pWOM6f5fROaD3S6S31vpdimnkjN) |
+| 2023 |Tech Talks | Introduction to CSM | [slides](https://docs.google.com/presentation/d/1WOx0E-n1MWR3j3lsqvc-7ED9xL-ouH4P) |
+| 2023 |Tech Talks | Telemetry Data Sharing Update | [slides](https://docs.google.com/presentation/d/1l2-oJDsyGsVHDtrOzHBZS9DO3T-53Sdk) |
+
+
+
+#### Work In Progress (unpublished)
+
+-   [Telemetry Data sharing white
+    paper](https://docs.google.com/document/d/1kZbu1-g2bQDwpOYYVwM6wnXm9Z3BOtEj)
+-   [In-band Management
+    Agent](https://docs.google.com/document/d/1v5h2_1aTSB_z7VCy13BHp2fyPi_8GVJH/)
+-   [OCP 2024 Lifecycle Management
+    slides](https://docs.google.com/presentation/d/1kQiA2c9LXvYLwUqLVdzb1nYdqf4CR1JI/)
+
+### Past Events
+
+#### FTI
+
+-   2021 Future Technologies Initiative Kickoff Webinar -
+    [Video](https://www.youtube.com/watch?v=7YfYmUWFt_8),
+    [Slides](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/1da1e37821a422333c9b931390bac962075d20f2.pdf)
+
+====Workstream===
+
+-   Coming
+
+### Recordings from Past Calls
+
+-   [Aug 09, 2024](https://www.youtube.com/watch?v=WDImzVXL7lM)
+-   [Aug 02, 2024](https://www.youtube.com/watch?v=WKsgJ-c9C0Y)
+-   [Jul 26, 2024](https://www.youtube.com/watch?v=2axvPCYM53Y)
+-   [Jul 19, 2024](https://www.youtube.com/watch?v=x7ZJBYtFj4w)
+-   [Jul 12, 2024](https://www.youtube.com/watch?v=bE-T07XHEck)
+-   [Jun 28, 2024](https://www.youtube.com/watch?v=4KoCcp_KsXw)
+-   [Jun 21, 2024](https://www.youtube.com/watch?v=l-UE3kcPTaU)
+-   [Jun 14, 2024](https://www.youtube.com/watch?v=DfRxnIa42FQ)
+-   [Jun 07, 2024](https://www.youtube.com/watch?v=cLauJfNJCa4)
+-   [May 31, 2024](https://www.youtube.com/watch?v=Y_TRW5Dhhys)
+-   [May 24, 2024](https://www.youtube.com/watch?v=IGbFCtyGkdA)
+-   [May 17, 2024](https://www.youtube.com/watch?v=6gwZ84HLa58)
+-   [May 10, 2024](https://www.youtube.com/watch?v=jWbnwgbcmxw)
+-   [Apr 19, 2024](https://www.youtube.com/watch?v=OooZpVck-uA)
+-   [Apr 12, 2024](https://www.youtube.com/watch?v=VLycjZJ7ncw)
+-   [Apr 05, 2024](https://www.youtube.com/watch?v=575kZ9psKlE)
+-   [Mar 15, 2024](https://www.youtube.com/watch?v=3UQlOBOz-W4)
+-   [Mar 08, 2024](https://www.youtube.com/watch?v=VIoBnpuBR1A)
+-   [Mar 01, 2024](https://www.youtube.com/watch?v=1JjobX_fXe8)
+-   [Feb 23, 2024](https://www.youtube.com/watch?v=_ddEPIqZF-c)
+-   [Feb 16, 2024](https://www.youtube.com/watch?v=HouKXHQI_nQ)
+-   [Feb 09, 2024](https://www.youtube.com/watch?v=kKbF7-I0Zeg)
+-   [February 02, 2024](https://www.youtube.com/watch?v=nDm9YHXnJys)
+-   [January 26, 2024](https://www.youtube.com/watch?v=lmQeSaHTJ5U)
+-   [January 19, 2024](https://www.youtube.com/watch?v=NIRNDQaxhoE)
+-   [January 12, 2024](https://www.youtube.com/watch?v=dxYm74O7pWI)
+-   [January 05, 2024](https://www.youtube.com/watch?v=-hYBg1wl_7Y)
+-   [December 22, 2023](https://www.youtube.com/watch?v=B8bb0iPyLWo)
+-   [December 15, 2023](https://www.youtube.com/watch?v=FK5q9OICHO0)
+-   [December 8, 2023](https://www.youtube.com/watch?v=Boq1ooGut6Y)
+-   [December 01, 2023](https://www.youtube.com/watch?v=2jGs0qXn_ks)
+-   [November 17, 2023](https://www.youtube.com/watch?v=4QCSXWtXqEs)
+-   [November 3, 2023](https://www.youtube.com/watch?v=BgZpKmhUaWA)
+-   [October 27, 2023](https://www.youtube.com/watch?v=wE_kjhc8vIE)
+-   [October 13, 2023](https://www.youtube.com/watch?v=5XrYbyx7xeg)
+-   [October 6, 2023](https://www.youtube.com/watch?v=CkCXZlX2R0E)
+-   [September 29, 2023](https://www.youtube.com/watch?v=f39lPXNXRNk)
+-   [September 26, 2023](https://www.youtube.com/watch?v=WbZXtAD-Bqc)
+-   [September 22, 2023](https://www.youtube.com/watch?v=jANZI1E4gBE)
+-   [September 15, 2023](https://www.youtube.com/watch?v=NM4_-Vlnm98)
+-   [September 08, 2023 @
+    9:15AM](https://www.youtube.com/watch?v=G3aPk6A3HJg)
+-   [September 08, 2023 @
+    9AM](https://www.youtube.com/watch?v=b3EgxzJ6iF8)
+-   [September 01, 2023](https://www.youtube.com/watch?v=yJppToLgQL0)
+
+Workstream drive:
+[OCP CSM Public documents](https://drive.google.com/drive/u/1/folders/1Qbl-Ld2n7gVfcvq6hhb963HVq5Ig-Ky-)
