@@ -46,7 +46,7 @@ Nachimuthu](mailto:sammy.nachimuthu@ocproject.net) (Intel)
 | 2023 |OCP Global Summit | Lifecycle at scale | [slides](https://docs.google.com/presentation/d/1mHD82pWOM6f5fROaD3S6S31vpdimnkjN) |
 | 2023 |Tech Talks | Introduction to CSM | [slides](https://docs.google.com/presentation/d/1WOx0E-n1MWR3j3lsqvc-7ED9xL-ouH4P) |
 | 2023 |Tech Talks | Telemetry Data Sharing Update | [slides](https://docs.google.com/presentation/d/1l2-oJDsyGsVHDtrOzHBZS9DO3T-53Sdk) |
-
+| 2021 |FTI Kickoff Webinar | Introduction | [Video](https://www.youtube.com/watch?v=7YfYmUWFt_8), [Slides](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/1da1e37821a422333c9b931390bac962075d20f2.pdf)|
 
 
 #### Work In Progress (unpublished)
@@ -57,18 +57,6 @@ Nachimuthu](mailto:sammy.nachimuthu@ocproject.net) (Intel)
     Agent](https://docs.google.com/document/d/1v5h2_1aTSB_z7VCy13BHp2fyPi_8GVJH/)
 -   [OCP 2024 Lifecycle Management
     slides](https://docs.google.com/presentation/d/1kQiA2c9LXvYLwUqLVdzb1nYdqf4CR1JI/)
-
-### Past Events
-
-#### FTI
-
--   2021 Future Technologies Initiative Kickoff Webinar -
-    [Video](https://www.youtube.com/watch?v=7YfYmUWFt_8),
-    [Slides](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/1da1e37821a422333c9b931390bac962075d20f2.pdf)
-
-====Workstream===
-
--   Coming
 
 ### Recordings from Past Calls
 
