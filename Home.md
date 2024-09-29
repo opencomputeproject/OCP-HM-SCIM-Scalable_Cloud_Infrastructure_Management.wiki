@@ -46,6 +46,10 @@ Nachimuthu](mailto:sammy.nachimuthu@ocproject.net) (Intel)
 | 2023 |OCP Global Summit | Lifecycle at scale | [slides](https://docs.google.com/presentation/d/1mHD82pWOM6f5fROaD3S6S31vpdimnkjN) |
 | 2023 |Tech Talks | Introduction to CSM | [slides](https://docs.google.com/presentation/d/1WOx0E-n1MWR3j3lsqvc-7ED9xL-ouH4P) |
 | 2023 |Tech Talks | Telemetry Data Sharing Update | [slides](https://docs.google.com/presentation/d/1l2-oJDsyGsVHDtrOzHBZS9DO3T-53Sdk) |
+|2022 | OCP Global Summit| CSM Updates | [slides](https://docs.google.com/presentation/d/1L88jmui2w8j_YaM-8_b0rmkkb4Dzok6T) |
+| 2022| OCP Global Summit | Satellite Management Controller for Storage Devices | [slides](https://docs.google.com/presentation/d/1HgUYUHgUxFAmJzpSsGU6UdkNjm8VVQx2) |
+| 2022 | OCP Global Summit | Inband Management Agent | [slides](https://docs.google.com/presentation/d/13ZCOO633qyPrfOfRjdfp6uXv1OUAg-_y) |
+| 2022 | OCP Global Summit | Telemetry Data Sharing | [slides](https://docs.google.com/presentation/d/1UoHbx25Wr1MptlIUyQKRcOMTqkeJ_4LM) |
 | 2021 |FTI Kickoff Webinar | Introduction | [Video](https://www.youtube.com/watch?v=7YfYmUWFt_8), [Slides](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/1da1e37821a422333c9b931390bac962075d20f2.pdf)|
 
 
