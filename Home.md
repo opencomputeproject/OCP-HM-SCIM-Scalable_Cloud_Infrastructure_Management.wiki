@@ -30,11 +30,9 @@ Nachimuthu](mailto:sammy.nachimuthu@ocproject.net) (Intel)
 
 #### Meeting minutes and agenda
 
--   [Running
-    Agenda](https://docs.google.com/document/d/1zpPrzQoyWA5AkrpGKUQpyQKYmi3oNZeu)
--   Meeting Minutes - Coming Soon
-    \[<https://www.opencompute.org/projects/cloud-service-model-workstream> CSM
-    Meeting calendar\]
+- [Running Agenda](https://docs.google.com/document/d/1zpPrzQoyWA5AkrpGKUQpyQKYmi3oNZeu)
+- Meeting Minutes - Coming Soon
+- [Meeting calendar](<https://www.opencompute.org/projects/cloud-service-model-workstream)
 
 #### Published presentations
 
