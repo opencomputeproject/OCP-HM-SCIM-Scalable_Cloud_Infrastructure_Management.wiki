@@ -23,8 +23,6 @@ the Hardware Management Project
 - Joining the mailing list - [CSM Mailing list](https://ocp-all.groups.io/g/Cloud-Service-Model)
 - Attending the meetings 
 
-### Documents, Presentations
-
 ### Meeting minutes and agenda
 
 - [Running Agenda](https://docs.google.com/document/d/1zpPrzQoyWA5AkrpGKUQpyQKYmi3oNZeu)
