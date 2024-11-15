@@ -25,13 +25,13 @@ the Hardware Management Project
 
 ### Documents, Presentations
 
-#### Meeting minutes and agenda
+### Meeting minutes and agenda
 
 - [Running Agenda](https://docs.google.com/document/d/1zpPrzQoyWA5AkrpGKUQpyQKYmi3oNZeu)
 - Meeting Minutes - Coming Soon
 - [Meeting calendar](https://www.opencompute.org/projects/cloud-service-model-workstream)
 
-#### Published presentations
+### Published presentations
 
 | Year | Venue | Title           |     |
 |------|-------|-----------------|-----|
@@ -48,7 +48,7 @@ the Hardware Management Project
 | 2021 |FTI Kickoff Webinar | Introduction | [Video](https://www.youtube.com/watch?v=7YfYmUWFt_8), [Slides](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/1da1e37821a422333c9b931390bac962075d20f2.pdf)|
 
 
-#### Work In Progress (unpublished)
+### Work In Progress (unpublished)
 
 -   [Telemetry Data sharing white
     paper](https://docs.google.com/document/d/1kZbu1-g2bQDwpOYYVwM6wnXm9Z3BOtEj)
