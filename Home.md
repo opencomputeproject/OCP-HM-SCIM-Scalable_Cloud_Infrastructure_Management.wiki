@@ -15,8 +15,8 @@ the Hardware Management Project
 
 ### Workstream Co-Leads
 
-- [Murugasamy (Sammy) Nachimuthu](mailto:sammy.nachimuthu@ocproject.net)
-- [Panos Christeas](mailto:panos.christeas@ocproject.net) (Meta)
+- Murugasamy (Sammy) Nachimuthu - sammy.nachimuthu@ocproject.net
+- Panos Christeas (Meta) - panos.christeas@ocproject.net
 
 ### Get Involved by
 
