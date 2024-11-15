@@ -31,6 +31,15 @@ the Hardware Management Project
 - Meeting Minutes - Coming Soon
 - [Meeting calendar](https://www.opencompute.org/projects/cloud-service-model-workstream)
 
+### Work In Progress (unpublished)
+
+-   [Telemetry Data sharing white
+    paper](https://docs.google.com/document/d/1kZbu1-g2bQDwpOYYVwM6wnXm9Z3BOtEj)
+-   [In-band Management
+    Agent](https://docs.google.com/document/d/1v5h2_1aTSB_z7VCy13BHp2fyPi_8GVJH/)
+-   [OCP 2024 Lifecycle Management
+    slides](https://docs.google.com/presentation/d/1kQiA2c9LXvYLwUqLVdzb1nYdqf4CR1JI/)
+
 ### Published presentations
 
 | Year | Venue | Title           |     |
@@ -46,16 +55,6 @@ the Hardware Management Project
 | 2022 | OCP Global Summit | Inband Management Agent | [slides](https://docs.google.com/presentation/d/13ZCOO633qyPrfOfRjdfp6uXv1OUAg-_y) |
 | 2022 | OCP Global Summit | Telemetry Data Sharing | [slides](https://docs.google.com/presentation/d/1UoHbx25Wr1MptlIUyQKRcOMTqkeJ_4LM) |
 | 2021 |FTI Kickoff Webinar | Introduction | [Video](https://www.youtube.com/watch?v=7YfYmUWFt_8), [Slides](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/1da1e37821a422333c9b931390bac962075d20f2.pdf)|
-
-
-### Work In Progress (unpublished)
-
--   [Telemetry Data sharing white
-    paper](https://docs.google.com/document/d/1kZbu1-g2bQDwpOYYVwM6wnXm9Z3BOtEj)
--   [In-band Management
-    Agent](https://docs.google.com/document/d/1v5h2_1aTSB_z7VCy13BHp2fyPi_8GVJH/)
--   [OCP 2024 Lifecycle Management
-    slides](https://docs.google.com/presentation/d/1kQiA2c9LXvYLwUqLVdzb1nYdqf4CR1JI/)
 
 ### Recordings from Past Calls
 
