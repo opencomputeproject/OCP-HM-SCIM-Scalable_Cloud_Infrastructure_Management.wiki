@@ -15,6 +15,7 @@ the Hardware Management Project
 
 ### Workstream Co-Leads
 
+- Jim Harford (Broadcom) - Jim.Harford@ocproject.net
 - Murugasamy (Sammy) Nachimuthu - sammy.nachimuthu@ocproject.net
 - Panos Christeas (Meta) - panos.christeas@ocproject.net
 
