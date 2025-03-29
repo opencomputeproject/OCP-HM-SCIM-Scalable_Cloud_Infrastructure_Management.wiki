@@ -7,11 +7,18 @@ This workstream's purpose is to drive an industry-wide effort to address
 Providers, across the lifecycle of assets and vendor-customer
 boundaries.
 
-[Full Scope statement](Workstream-Scope "wikilink")
+The Cloud Service Model subproject will address hardware management of large data centers (100,000 nodes or more), creating white papers in the following areas:
+
+- Architectures, protocols, and data models that communicate hardware management information across data center networks
+- Analysis of existing communication mechanisms and interacting with standards bodies to improve the effectiveness of those mechanisms for hardware management at data center scale
+- Management challenges associated with new technologies (e.g: ML/AI, DDR, PCIe/CXL,  RDMA, Quantum computing, etc)
+- Predictive models that forecast how anticipated aspects of hardware systems affect the financial performance of the data center
+
+<!--- [Full Scope statement](Workstream-Scope "wikilink") --->
 
 This workstream was originally formed under the **Future Technologies
 Initiative** in 2019. In 2023, the workstream became a workstream within
-the Hardware Management Project
+the Hardware Management Project.
 
 ### Workstream Lead
 
