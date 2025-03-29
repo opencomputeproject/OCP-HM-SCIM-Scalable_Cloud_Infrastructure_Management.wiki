@@ -13,11 +13,9 @@ This workstream was originally formed under the **Future Technologies
 Initiative** in 2019. In 2023, the workstream became a workstream within
 the Hardware Management Project
 
-### Workstream Co-Leads
+### Workstream Lead
 
 - Jim Harford (Broadcom) - Jim.Harford@ocproject.net
-- Murugasamy (Sammy) Nachimuthu - sammy.nachimuthu@ocproject.net
-- Panos Christeas (Meta) - panos.christeas@ocproject.net
 
 ### Get Involved by
 
