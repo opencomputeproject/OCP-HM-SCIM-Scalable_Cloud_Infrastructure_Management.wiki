@@ -41,6 +41,7 @@ the Hardware Management Project
 
 | Year | Venue | Title           |     |
 |------|-------|-----------------|-----|
+| 2024 |OCP Global Summit| Applying Model-based SystemsEngineering to Data Center Lifecycle | [slides](https://docs.google.com/presentation/u/1/d/1FQVK7ifdfVugUVViEzIOTjCpJX47I-Wg) |
 | 2024 |Regional Summit Lisbon | Lifecycle Management | [slides](https://docs.google.com/presentation/d/1j022Pm1XgZWr-VmkLtRCstCH5FWSjw5g) |
 | 2023 |OCP Global Summit| De-mystifying In-Band/Out-of-Band methods | [slides](https://docs.google.com/presentation/d/1YlOJyE2U5odVFEE2YtpkSAm7JqCBa-QK/) |
 | 2023 |OCP Global Summit | Panel: OCP framework for utilizing ML/AI for at scale fleet management | [slides](https://docs.google.com/presentation/d/1OW_d0Kn826T_HMGUViy8CBUKyI5X66_q/) |
