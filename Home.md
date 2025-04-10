@@ -108,4 +108,4 @@ the Hardware Management Project.
 -   [September 01, 2023](https://www.youtube.com/watch?v=yJppToLgQL0)
 
 Workstream drive:
-[OCP CSM Public documents](https://drive.google.com/drive/u/1/folders/1Qbl-Ld2n7gVfcvq6hhb963HVq5Ig-Ky-)
+[OCP SCIM Public documents](https://drive.google.com/drive/u/1/folders/1Qbl-Ld2n7gVfcvq6hhb963HVq5Ig-Ky-)
