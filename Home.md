@@ -14,9 +14,7 @@ The Scalable Cloud Infrastructure Management workstream will address hardware ma
 
 <!--- [Full Scope statement](Workstream-Scope "wikilink") --->
 
-This workstream was originally formed under the **Future Technologies
-Initiative** in 2019. In 2023, the workstream became a workstream within
-the Hardware Management Project.
+This workstream was originally formed under the **Future Technologies Initiative** in 2019. In 2023, the workstream became the Cloud Service Model (CSM) workstream within the Hardware Management Project.  In 2025, it was renamed to Scalable Cloud Infrastructure Management (SCIM) workstream, remaining within the Hardware Management Project.
 
 ### Workstream Lead
 
