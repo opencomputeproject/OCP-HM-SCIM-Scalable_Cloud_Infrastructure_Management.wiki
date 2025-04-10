@@ -24,7 +24,7 @@ the Hardware Management Project.
 
 ### Get Involved by
 
-- Joining the mailing list - [CSM Mailing list](https://ocp-all.groups.io/g/Cloud-Service-Model)
+- Joining the mailing list - [SCIM Mailing list](https://ocp-all.groups.io/g/Cloud-Service-Model)
 - Attending the meetings 
 
 ### Meeting minutes and agenda
