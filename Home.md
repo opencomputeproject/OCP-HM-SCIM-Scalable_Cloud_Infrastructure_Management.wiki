@@ -1,11 +1,11 @@
-## Cloud Service Model workstream
+## Scalable Cloud Infrastructure Management (SCIM) workstream
 
 <img src="https://github.com/opencomputeproject/OCP-HM-CSM-Cloud_Service_Model/assets/111308254/253f808f-c19e-40f1-96a5-f37a5322035a" width="125" alt="OCP Cloud Service Model logo" />
 
 <!--- This workstream's purpose is to drive an industry-wide effort to address *scaling* of hardware management systems to the size of Cloud Service
 Providers, across the lifecycle of assets and vendor-customer boundaries.   --->
 
-The Cloud Service Model workstream will address hardware management of large data centers (100,000 nodes or more), creating white papers in the following areas:
+The Scalable Cloud Infrastructure Management workstream will address hardware management of large data centers (100,000 nodes or more), creating documents in the following areas:
 
 - Architectures, protocols, and data models that communicate hardware management information across data center networks;
 - Analysis of existing communication mechanisms and interacting with standards bodies to improve the effectiveness of those mechanisms for hardware management at data center scale;
