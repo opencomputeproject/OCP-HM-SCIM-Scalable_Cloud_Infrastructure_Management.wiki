@@ -27,7 +27,7 @@ This workstream was originally formed under the **Future Technologies Initiative
 
 ### Meeting minutes and agenda
 
-- [Running Agenda](https://docs.google.com/document/d/1zpPrzQoyWA5AkrpGKUQpyQKYmi3oNZeu)
+- Meeting Agenda - Distributed via the mailing list, typically one or two days prior to the meeting.
 - Meeting Minutes - Coming Soon
 - [Meeting calendar](https://www.opencompute.org/projects/cloud-service-model-workstream)
 
