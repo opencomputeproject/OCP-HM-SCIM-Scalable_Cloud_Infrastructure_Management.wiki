@@ -58,8 +58,8 @@ This workstream was originally formed under the **Future Technologies Initiative
 | 2021 |FTI Kickoff Webinar | Introduction | [Video](https://www.youtube.com/watch?v=7YfYmUWFt_8), [Slides](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/1da1e37821a422333c9b931390bac962075d20f2.pdf)|
 
 ### Recordings from Past Calls
--   [May 02, 2025](https://drive.google.com/file/d/1OrX7IMaZraRNb0ZS5YDPhlzgh9cB9Bmm/view)
--   [Apr 04, 2025](https://drive.google.com/file/d/1DV5-5NXjJ4dmPuOcVze1_heY-HXvjIU2/view)
+-   [May 02, 2025](https://drive.google.com/file/d/1SI-5y1rck3rOIgbwQIQRKGad-jMVHMUc/view?usp=drive_link)
+-   [Apr 04, 2025](https://drive.google.com/file/d/1Gje6IJhlme4srj_QvgOzj6-lffc3Z20_/view?usp=drive_link)
 -----------------------------
 -   [Aug 09, 2024](https://www.youtube.com/watch?v=WDImzVXL7lM)
 -   [Aug 02, 2024](https://www.youtube.com/watch?v=WKsgJ-c9C0Y)
