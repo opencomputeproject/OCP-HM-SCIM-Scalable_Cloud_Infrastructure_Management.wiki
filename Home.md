@@ -57,6 +57,10 @@ This workstream was originally formed under the **Future Technologies Initiative
 | 2022 | OCP Global Summit | Telemetry Data Sharing | [slides](https://docs.google.com/presentation/d/1UoHbx25Wr1MptlIUyQKRcOMTqkeJ_4LM) |
 | 2021 |FTI Kickoff Webinar | Introduction | [Video](https://www.youtube.com/watch?v=7YfYmUWFt_8), [Slides](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/1da1e37821a422333c9b931390bac962075d20f2.pdf)|
 
+### AI-generated Summaries of Past Calls
+-   [May 02, 2025](https://docs.google.com/document/d/19r6hWZS80SDWRMCtW3LfFMDTE3tg6LQA/edit)
+-   [Apr 04, 2025](https://docs.google.com/document/d/1gu4WQsUxYN_UABCHKjqDF0ba51q0Cu1B/edit)
+
 ### Recordings from Past Calls
 -   [May 02, 2025](https://drive.google.com/file/d/1Gje6IJhlme4srj_QvgOzj6-lffc3Z20_/view?usp=drive_link)
 -   [Apr 04, 2025](https://drive.google.com/file/d/1SI-5y1rck3rOIgbwQIQRKGad-jMVHMUc/view?usp=drive_link)
