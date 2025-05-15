@@ -25,10 +25,11 @@ This workstream was originally formed under the **Future Technologies Initiative
 - Joining the mailing list - [SCIM Mailing list](https://ocp-all.groups.io/g/Cloud-Service-Model)
 - Attending the meetings 
 
-### Meeting agenda & minutes
+### Meeting Information
 
 - Meeting Agenda - Distributed via the mailing list, typically one or two days prior to the meeting.
 - Meeting Minutes - See below for AI-generated meeting summaries - _accuracy may vary_!!!
+- Meeting Recordings - See below.
 - [Meeting calendar](https://www.opencompute.org/projects/cloud-service-model-workstream)
 
 ### Work In Progress (unpublished)
