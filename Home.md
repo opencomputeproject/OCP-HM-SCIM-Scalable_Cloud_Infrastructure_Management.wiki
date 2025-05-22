@@ -32,6 +32,10 @@ This workstream was originally formed under the **Future Technologies Initiative
 - Meeting Recordings - See below.
 - [Meeting calendar](https://www.opencompute.org/projects/cloud-service-model-workstream)
 
+### Workstream drive:
+
+- [OCP SCIM Public documents](https://drive.google.com/drive/u/1/folders/1Qbl-Ld2n7gVfcvq6hhb963HVq5Ig-Ky-)
+
 ### Work In Progress (unpublished)
 
 -   [Telemetry Data sharing white
@@ -119,6 +123,3 @@ This workstream was originally formed under the **Future Technologies Initiative
 -   [September 08, 2023 @
     9AM](https://www.youtube.com/watch?v=b3EgxzJ6iF8)
 -   [September 01, 2023](https://www.youtube.com/watch?v=yJppToLgQL0)
-
-Workstream drive:
-[OCP SCIM Public documents](https://drive.google.com/drive/u/1/folders/1Qbl-Ld2n7gVfcvq6hhb963HVq5Ig-Ky-)
