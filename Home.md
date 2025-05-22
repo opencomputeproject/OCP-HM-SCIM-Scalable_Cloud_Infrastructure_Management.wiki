@@ -63,8 +63,15 @@ This workstream was originally formed under the **Future Technologies Initiative
 -   [Apr 04, 2025](https://docs.google.com/document/d/1gu4WQsUxYN_UABCHKjqDF0ba51q0Cu1B/edit)
 
 ### Recordings from Past Calls
--   May 02, 2025 - [recording](https://drive.google.com/file/d/1Gje6IJhlme4srj_QvgOzj6-lffc3Z20_/view?usp=drive_link)
--   Apr 04, 2025 - [recording](https://drive.google.com/file/d/1SI-5y1rck3rOIgbwQIQRKGad-jMVHMUc/view?usp=drive_link)
+-   May 02, 2025 - [here](https://drive.google.com/file/d/1Gje6IJhlme4srj_QvgOzj6-lffc3Z20_/view?usp=drive_link)
+-   Apr 04, 2025 - [here](https://drive.google.com/file/d/1SI-5y1rck3rOIgbwQIQRKGad-jMVHMUc/view?usp=drive_link)
+
+### Past Calls
+
+|     Date     |  Recording  |  AI Summary  |
+|--------------|-------------|--------------|
+| Apr 04, 2025 | [here](https://drive.google.com/file/d/1SI-5y1rck3rOIgbwQIQRKGad-jMVHMUc/view?usp=drive_link) | JJH |
+
 -----------------------------
 -   [Aug 09, 2024](https://www.youtube.com/watch?v=WDImzVXL7lM)
 -   [Aug 02, 2024](https://www.youtube.com/watch?v=WKsgJ-c9C0Y)
