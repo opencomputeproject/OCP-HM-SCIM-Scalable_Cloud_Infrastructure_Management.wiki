@@ -68,7 +68,7 @@ This workstream was originally formed under the **Future Technologies Initiative
 
 ### Past Calls
 
-|     Date     |  Recording  |  AI Summary  |
+|     Date     | Recording | AI Summary (raw) |
 |--------------|-------------|--------------|
 | Apr 04, 2025 |   [here](https://drive.google.com/file/d/1SI-5y1rck3rOIgbwQIQRKGad-jMVHMUc/view?usp=drive_link) |   [here](https://docs.google.com/document/d/1gu4WQsUxYN_UABCHKjqDF0ba51q0Cu1B/edit) |
 
