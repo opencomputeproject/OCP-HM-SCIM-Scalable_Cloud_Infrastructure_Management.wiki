@@ -66,11 +66,11 @@ This workstream was originally formed under the **Future Technologies Initiative
 
 |     Date     | Recording | AI Summary (raw) |
 |--------------|-------------|--------------|
-| June 13, 2025 | [WIP]() | [WIP]() |
-| May 30, 2025 | [WIP]() | [WIP]() |
+| June 13, 2025 | [here](https://drive.google.com/file/d/1WhNASMNHYoAQT2bCpO-Tof7znfzXQ-pm/view?usp=drive_link) | [here](https://docs.google.com/document/d/1cmibAsVni4j-Rydoi7luffz8J8fla3jQ/edit?usp=drive_link&ouid=107536665741925966129&rtpof=true&sd=true) |
+| May 30, 2025 | [here](https://drive.google.com/file/d/1hWwAq1whcZz2suXi35ih14oi6s_W47_t/view?usp=drive_link) | [here](https://docs.google.com/document/d/1zd_J27FWWfd-xi71cy6QErVFY3P_TgeV/edit?usp=drive_link&ouid=107536665741925966129&rtpof=true&sd=true) |
 | May 16, 2025 | [here](https://drive.google.com/file/d/1dsRWneHe7yG9Zs2o1Ht-Eoocw1f2_mh5/view?usp=drive_link) | [here](https://docs.google.com/document/d/1UNhClnjtHFUo_ILhXQIKCCan-Z5DjBMb/edit?usp=drive_link&ouid=107536665741925966129&rtpof=true&sd=true) |
 | May 02, 2025 | [here](https://drive.google.com/file/d/1Gje6IJhlme4srj_QvgOzj6-lffc3Z20_/view?usp=drive_link) | [here](https://docs.google.com/document/d/19r6hWZS80SDWRMCtW3LfFMDTE3tg6LQA/edit) |
-| Apr 04, 2025 | [here](https://drive.google.com/file/d/1SI-5y1rck3rOIgbwQIQRKGad-jMVHMUc/view?usp=drive_link) | [here](https://docs.google.com/document/d/1gu4WQsUxYN_UABCHKjqDF0ba51q0Cu1B/edit) |
+| Apr 04, 2025 | [here](https://drive.google.com/file/d/1SI-5y1rck3rOIgbwQIQRKGad-jMVHMUc/view?usp=drive_link) | [here](https://docs.google.com/document/d/1gu4WQsUxYN_UABCHKjqDF0ba51q0Cu1B/view) |
 
 -----------------------------
 -   [Aug 09, 2024](https://www.youtube.com/watch?v=WDImzVXL7lM)
