@@ -67,7 +67,7 @@ This workstream was originally formed under the **Future Technologies Initiative
 |     Date     | Recording | AI Summary (raw) |
 |--------------|-------------|--------------|
 | July 25, 2025 | WIP | WIP |
-| July 11, 2025 | WIP | WIP |
+| July 11, 2025 | [here](https://drive.google.com/file/d/1z6sFYYb9XQtQln82AcyHt6z8HGsYBzbb/view?usp=drive_link) | WIP |
 | June 27, 2025 | [here](https://drive.google.com/file/d/1KGCAmEsQP-29Z3SMxhm-p4R74AjQTN8E/view?usp=drive_link) | [here](https://docs.google.com/document/d/1G6ZN9x-IfnzMXmffLGjAi-QgPIMInozq/view) |
 | June 13, 2025 | [here](https://drive.google.com/file/d/1WhNASMNHYoAQT2bCpO-Tof7znfzXQ-pm/view?usp=drive_link) | [here](https://docs.google.com/document/d/1cmibAsVni4j-Rydoi7luffz8J8fla3jQ/view) |
 | May 30, 2025 | [here](https://drive.google.com/file/d/1hWwAq1whcZz2suXi35ih14oi6s_W47_t/view?usp=drive_link) | [here](https://docs.google.com/document/d/1zd_J27FWWfd-xi71cy6QErVFY3P_TgeV/view) |
