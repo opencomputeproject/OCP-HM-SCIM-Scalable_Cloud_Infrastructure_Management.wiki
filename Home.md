@@ -66,30 +66,18 @@ This workstream was originally formed under the **Future Technologies Initiative
 
 |     Date     | Recording | AI Summary (raw) |
 |--------------|-------------|--------------|
-| Oct 3, 2025 | [here](https://drive.google.com/file/d/14rm-9WL-DatwNDP6vdi8n4lKGbyiY39L/view?usp=sharing) | \
-[here](https://docs.google.com/document/d/1vAZrK8yOZzMpVlSJ7E1q9oVdqSpFsmzX/view) |
-| Sept 5, 2025 | [here](https://drive.google.com/file/d/146qEpIflmJfcvvoEXD7y-pMeN71eOhWm/view?usp=sharing) |
-[here](https://docs.google.com/document/d/1vwN2CdrJw7Tt6mVjUdTqBiEin-oZ7tLp/view) |
-| August 22, 2025 | [here](https://drive.google.com/file/d/1sFo_n5fw5d6V1bAxknOwp-0Tny9a0Gmz/view?usp=sharing) |
-[here](https://docs.google.com/document/d/1QA-NasCNSTOvQC8Uq6Q3kXi8udKjF10K/view) |
-| August 8, 2025 | [here](https://drive.google.com/file/d/1nQEJH3zg-JZvMCVZbHedsdCECl5KEvch/view?usp=sharing) |
-[here](https://docs.google.com/document/d/1wr5Ui07i6PXrT86WHH5RgvbVgv-ONU5u/view) |
-| July 25, 2025 | [here](https://drive.google.com/file/d/100vrDq8V5zo9KBROpw8WMbBLnMf2r85u/view?usp=drive_link) |
-[here](https://docs.google.com/document/d/1yXnWomWMtWB0TdOtxBSsK09iSgSnvto5/view) |
-| July 11, 2025 | [here](https://drive.google.com/file/d/1z6sFYYb9XQtQln82AcyHt6z8HGsYBzbb/view?usp=drive_link) |
-[here](https://docs.google.com/document/d/1IixsA56IQ9mR33hhWujucitAEUFG0YHh/view) |
-| June 27, 2025 | [here](https://drive.google.com/file/d/1KGCAmEsQP-29Z3SMxhm-p4R74AjQTN8E/view?usp=drive_link) |
-[here](https://docs.google.com/document/d/1G6ZN9x-IfnzMXmffLGjAi-QgPIMInozq/view) |
-| June 13, 2025 | [here](https://drive.google.com/file/d/1WhNASMNHYoAQT2bCpO-Tof7znfzXQ-pm/view?usp=drive_link) |
-[here](https://docs.google.com/document/d/1cmibAsVni4j-Rydoi7luffz8J8fla3jQ/view) |
-| May 30, 2025 | [here](https://drive.google.com/file/d/1hWwAq1whcZz2suXi35ih14oi6s_W47_t/view?usp=drive_link) |
-[here](https://docs.google.com/document/d/1zd_J27FWWfd-xi71cy6QErVFY3P_TgeV/view) |
-| May 16, 2025 | [here](https://drive.google.com/file/d/1dsRWneHe7yG9Zs2o1Ht-Eoocw1f2_mh5/view?usp=drive_link) |
-[here](https://docs.google.com/document/d/1UNhClnjtHFUo_ILhXQIKCCan-Z5DjBMb/view) |
-| May 02, 2025 | [here](https://drive.google.com/file/d/1Gje6IJhlme4srj_QvgOzj6-lffc3Z20_/view?usp=drive_link) |
-[here](https://docs.google.com/document/d/19r6hWZS80SDWRMCtW3LfFMDTE3tg6LQA/view) |
-| Apr 04, 2025 | [here](https://drive.google.com/file/d/1SI-5y1rck3rOIgbwQIQRKGad-jMVHMUc/view?usp=drive_link) |
-[here](https://docs.google.com/document/d/1gu4WQsUxYN_UABCHKjqDF0ba51q0Cu1B/view) |
+| Oct 3, 2025 | [here](https://drive.google.com/file/d/14rm-9WL-DatwNDP6vdi8n4lKGbyiY39L/view?usp=sharing) | [here](https://docs.google.com/document/d/1vAZrK8yOZzMpVlSJ7E1q9oVdqSpFsmzX/view) |
+| Sept 5, 2025 | [here](https://drive.google.com/file/d/146qEpIflmJfcvvoEXD7y-pMeN71eOhWm/view?usp=sharing) | [here](https://docs.google.com/document/d/1vwN2CdrJw7Tt6mVjUdTqBiEin-oZ7tLp/view) |
+| August 22, 2025 | [here](https://drive.google.com/file/d/1sFo_n5fw5d6V1bAxknOwp-0Tny9a0Gmz/view?usp=sharing) | [here](https://docs.google.com/document/d/1QA-NasCNSTOvQC8Uq6Q3kXi8udKjF10K/view) |
+| August 8, 2025 | [here](https://drive.google.com/file/d/1nQEJH3zg-JZvMCVZbHedsdCECl5KEvch/view?usp=sharing) | [here](https://docs.google.com/document/d/1wr5Ui07i6PXrT86WHH5RgvbVgv-ONU5u/view) |
+| July 25, 2025 | [here](https://drive.google.com/file/d/100vrDq8V5zo9KBROpw8WMbBLnMf2r85u/view?usp=drive_link) | [here](https://docs.google.com/document/d/1yXnWomWMtWB0TdOtxBSsK09iSgSnvto5/view) |
+| July 11, 2025 | [here](https://drive.google.com/file/d/1z6sFYYb9XQtQln82AcyHt6z8HGsYBzbb/view?usp=drive_link) | [here](https://docs.google.com/document/d/1IixsA56IQ9mR33hhWujucitAEUFG0YHh/view) |
+| June 27, 2025 | [here](https://drive.google.com/file/d/1KGCAmEsQP-29Z3SMxhm-p4R74AjQTN8E/view?usp=drive_link) | [here](https://docs.google.com/document/d/1G6ZN9x-IfnzMXmffLGjAi-QgPIMInozq/view) |
+| June 13, 2025 | [here](https://drive.google.com/file/d/1WhNASMNHYoAQT2bCpO-Tof7znfzXQ-pm/view?usp=drive_link) | [here](https://docs.google.com/document/d/1cmibAsVni4j-Rydoi7luffz8J8fla3jQ/view) |
+| May 30, 2025 | [here](https://drive.google.com/file/d/1hWwAq1whcZz2suXi35ih14oi6s_W47_t/view?usp=drive_link) | [here](https://docs.google.com/document/d/1zd_J27FWWfd-xi71cy6QErVFY3P_TgeV/view) |
+| May 16, 2025 | [here](https://drive.google.com/file/d/1dsRWneHe7yG9Zs2o1Ht-Eoocw1f2_mh5/view?usp=drive_link) | [here](https://docs.google.com/document/d/1UNhClnjtHFUo_ILhXQIKCCan-Z5DjBMb/view) |
+| May 02, 2025 | [here](https://drive.google.com/file/d/1Gje6IJhlme4srj_QvgOzj6-lffc3Z20_/view?usp=drive_link) | [here](https://docs.google.com/document/d/19r6hWZS80SDWRMCtW3LfFMDTE3tg6LQA/view) |
+| Apr 04, 2025 | [here](https://drive.google.com/file/d/1SI-5y1rck3rOIgbwQIQRKGad-jMVHMUc/view?usp=drive_link) | [here](https://docs.google.com/document/d/1gu4WQsUxYN_UABCHKjqDF0ba51q0Cu1B/view) |
 
 -----------------------------
 -   [Aug 09, 2024](https://www.youtube.com/watch?v=WDImzVXL7lM)
