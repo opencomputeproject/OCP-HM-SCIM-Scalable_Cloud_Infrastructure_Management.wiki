@@ -23,7 +23,7 @@ This workstream was originally formed under the **Future Technologies Initiative
 ### Get Involved by
 
 - Joining the mailing list - [SCIM Mailing list](https://ocp-all.groups.io/g/Cloud-Service-Model)
-- Attending the meetings 
+- Attending the meetings (bi-weekly; see calendar)
 
 ### Meeting Information
 
