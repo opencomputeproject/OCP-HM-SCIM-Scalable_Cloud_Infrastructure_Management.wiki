@@ -66,6 +66,8 @@ This workstream was originally formed under the **Future Technologies Initiative
 
 |     Date     | Recording | AI Summary (raw) |
 |--------------|-------------|--------------|
+| Sept 11, 2026 | [here]() | [here]() |
+| Aug 14, 2026 | [here]() | [here]() |
 | Jul 17, 2026 | [here](https://drive.google.com/file/d/1zV7VKzTJbwZOE8I1GEzpWnL0CZIsrqHH/view?usp=sharing) | [here](https://docs.google.com/document/d/1dBPGjk8L9lg1lR_gOORtXYhqAP7k0zOD/view) |
 | Jun 19, 2026 | [here](https://drive.google.com/file/d/1tJZLz4ludad9pwoXc7YvFc95E4Gh9K7-/view?usp=sharing) | [here](https://docs.google.com/document/d/1evMgw5aeM-mkovO-s9FoM7CgZN39xtIz/view) |
 | Jun 5, 2026  | [here](https://drive.google.com/file/d/1vvWb8ULgResmpEsCIx3B6ppotyX-Uhx7/view?usp=sharing) | [here](https://docs.google.com/document/d/1YLhrYUGO5mp0l5LI8xhElPkK_asy6kig/view) |
